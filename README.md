@@ -89,4 +89,4 @@ playwright.config.ts
 
 ## License
 
-ISC
+MIT
